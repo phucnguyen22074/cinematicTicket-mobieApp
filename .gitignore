@@ -1,0 +1,83 @@
+cd 'C:\Users\ADMIN\Downloads\cinematicTicket'
+
+# 1) Khởi tạo git và commit (nếu chưa làm)
+git init
+git checkout -b main
+git config user.name "cinematicTicket uploader"
+git config user.email "noreply@example.com"
+git add .
+git commit -m "Initial commit"
+
+# 2) Thêm remote (tạo repository public 'cinematicTicket-mobieApp' trong tài khoản của bạn trước khi push)
+git remote add origin https://github.com/phucnguyen22074/cinematicTicket-mobieApp.git
+
+# 3) Push lên GitHub (sẽ yêu cầu bạn xác thực)
+git push -u origin main# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+/.idea
+.gradle
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.gradle/
+/.dart_tool/
+/.pub-cache/
+/.pub/
+.metadata
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+
+# iOS
+**/Pods/
+**/Runner.xcworkspace/
+**/GeneratedPluginRegistrant.*
+
+# macOS
+/.dart_tool/
+build/
+
+# Local env
+.env
+
